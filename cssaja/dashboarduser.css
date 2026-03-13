@@ -1,0 +1,115 @@
+/* ========= GLOBAL ========= */
+body {
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+/* ========= HEADER ========= */
+.home-header {
+    background: #b30000;
+    color: white;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    font-family: "Brush Script MT", cursive;
+    color: white;
+}
+
+.logo span {
+    color: #ffe2e2;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 18px;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border: 1px solid white;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    background: white;
+    color: #b30000;
+}
+
+/* ========= HERO ========= */
+.hero {
+    background: #b30000; /* warna dominan merah */
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin: 0;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* Tombol utama */
+.btn-primary {
+    background: white;
+    color: #b30000;
+    padding: 12px 26px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 18px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #b30000;
+    color: white;
+    border: 1px solid white;
+}
+
+/* ========= CONTACT SECTION ========= */
+.contact-section {
+    padding: 50px 20px;
+    background: #fff4f4;
+    text-align: center;
+    border-top: 4px solid #b30000;
+}
+
+.contact-section h3 {
+    font-size: 30px;
+    color: #b30000;
+    font-family: "Brush Script MT", cursive;
+}
+
+.contact-section p {
+    font-size: 16px;
+}
+
+/* ========= FOOTER ========= */
+footer {
+    background: #b30000;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 25px;
+    font-size: 15px;
+}

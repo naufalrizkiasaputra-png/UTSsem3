@@ -1,0 +1,154 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #1b1b1b;
+  color: #eee;
+  display: flex;
+}
+
+.sidebar {
+  width: 250px;
+  background: #121212;
+  height: 100vh;
+  padding: 20px;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.4);
+}
+
+.sidebar h2 {
+  color: rgb(255, 0, 0);
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 20px 0;
+}
+
+.sidebar ul li a {
+  color: #aaa;
+  text-decoration: none;
+  display: block;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.sidebar ul li a:hover {
+  background: #0ff2;
+  color: #fff;
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: 40px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  flex: 1;
+  background: #2a2a2a;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.card h3 {
+  color: rgb(255, 0, 0);
+}
+
+.card p {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #2a2a2a;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.data-table th, .data-table td {
+  padding: 12px;
+  border-bottom: 1px solid #444;
+  text-align: left;
+}
+
+.data-table th {
+  background: #c20000;
+  color: #fff;
+}
+
+.btn-hapus, .btn-edit {
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9em;
+}
+
+.btn-hapus {
+  background: #d00000;
+}
+
+.btn-edit {
+  background: #0077cc;
+}
+
+.btn-hapus:hover {
+  background: #ff4444;
+}
+
+.btn-edit:hover {
+  background: #3399ff;
+}
+
+.form-container {
+  background: #252525;
+  padding: 20px;
+  border-radius: 10px;
+  width: 50%;
+  margin-bottom: 20px;
+}
+
+.form-container input {
+  display: block;
+  width: 90%;
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+}
+
+.form-container button {
+  background: #c20000;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.form-container button:hover {
+  background: #ff4444;
+}
+
+select {
+  width: 93%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  margin: 10px 0;
+  background: #333;
+  color: #eee;
+}

@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: #fff4f4;
+}
+
+.container {
+    width: 80%;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 2px solid #b30000;
+    box-shadow: 0 0 10px rgba(179,0,0,0.2);
+}
+
+h2 {
+    color: #b30000;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    border: 2px solid #b30000;
+}
+
+table th {
+    background: #b30000;
+    color: white;
+    padding: 12px;
+    text-transform: uppercase;
+}
+
+table td {
+    padding: 12px;
+    border: 1px solid #b30000;
+}
+
+h3 {
+    margin-top: 25px;
+    font-size: 22px;
+    color: #b30000;
+}
+
+/* STATUS */
+b {
+    color: #b30000;
+}
+
+/* RADIO BUTTON AREA */
+form label {
+    font-size: 16px;
+    color: #b30000;
+    font-weight: 600;
+}
+
+/* QRIS & BANK BOX */
+#qris, #transfer {
+    border: 2px solid #b30000;
+    padding: 15px;
+    border-radius: 8px;
+    background: #ffe5e5;
+}
+
+#qris h4, #transfer h4 {
+    color: #b30000;
+}
+
+/* INPUT FILE */
+input[type="file"] {
+    margin-top: 10px;
+}
+
+/* BUTTON */
+button {
+    background: #b30000;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+    color: #b30000;
+    border: 2px solid #b30000;
+}
+
+/* LINK */
+a {
+    color: #b30000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
